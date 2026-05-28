@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Tu Tienda de Zapatillas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="cabecera">
+        <div class="contenedor cabecera-flex">
+            <div class="logo">
+                <img src="img/logo.png" alt="Logo Tienda">
+            </div>
+        </div>
+        <nav class="menu-principal">
+            <ul>
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="hombre.html">HOMBRE</a></li>
+                <li><a href="mujer.html">MUJER</a></li>
+                <li><a href="nino.html">NIÑO</a></li>
+                <li><a href="nina.html">NIÑA</a></li>
+                <li><a href="nosotros.html" class="activo">NOSOTROS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="carrusel">
+            <img src="img/gb1.png" alt="Oferta 1">
+            <img src="img/gb2.png" alt="Oferta 2">
+            <img src="img/gb3.png" alt="Oferta 3">
+            <img src="img/gb4.png" alt="Oferta 4">
+        </div>
+        <div class="puntos">
+            <span class="punto p1"></span>
+            <span class="punto p2"></span>
+            <span class="punto p3"></span>
+            <span class="punto p4"></span>
+        </div>
+    </section>
+
+    <main class="contenedor nosotros">
+        <h2 class="titulo-seccion">Acerca de Nosotros</h2>
+
+        <div class="descripcion-corta">
+            <p>Somos tu tienda de confianza en Santa Cruz, Bolivia. Zapatillas cómodas, modernas y de calidad para toda la familia. Trabajamos cada día para darte lo mejor al mejor precio. ¡Gracias por elegirnos!</p>
+        </div>
+
+        <div class="redes-sociales">
+            <h3>Síguenos en nuestras redes</h3>
+            <a href="https://www.facebook.com/profile.php?id=100083113835329&locale=es_LA" target="_blank" class="red-link">Facebook</a>
+            <a href="https://www.tiktok.com/@1deoct" target="_blank" class="red-link">TikTok</a>
+            <a href="https://www.youtube.com/@Ronny-zc7vl" target="_blank" class="red-link">YouTube</a>
+        </div>
+
+        <div class="formulario-completo">
+            <h3>¡Cuéntanos un poco de ti y lo que necesitas!</h3>
+            <form>
+                <label>Tu nombre completo:</label><br>
+                <input type="text" name="nombre" placeholder="Escribe tu nombre" required><br><br>
+
+                <label>Tu correo electrónico:</label><br>
+                <input type="email" name="correo" placeholder="tucorreo@ejemplo.com" required><br><br>
+
+                <label>¿En qué año naciste?</label><br>
+                <input type="number" name="nacimiento" placeholder="Ej: 1995" min="1940" max="2020"><br><br>
+
+                <label>¿Qué producto o modelo te gustaría que traigamos?</label><br>
+                <textarea name="pedido" rows="3" placeholder="Ej: Zapatillas deportivas color azul, tallas grandes, etc."></textarea><br><br>
+
+                <label>¿Qué podríamos mejorar para atenderte mejor?</label><br>
+                <textarea name="mejora" rows="3" placeholder="Ej: Más variedad, precios, atención, etc."></textarea><br><br>
+
+                <button type="submit" class="btn-enviar">Enviar mis datos</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
